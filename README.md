@@ -7,7 +7,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-7289DA?logo=discord&logoColor=white)](https://discord.gg/8mtJc3w4DT)
 [![GitHub](https://img.shields.io/badge/GitHub-@yofriendfromschool1-181717?logo=github)](https://github.com/yofriendfromschool1)
-
+prompt optimization: https://coursiv.io/tools/prompt-optimizer https://benchlm.ai/tools/prompt-optimizer https://github.com/linshenkx/prompt-optimizer https://promptoptimizer.tools/
 > Bypass AI detectors, AI tools, cheating resources, and more.
 
 > **📌 NOTE:** If any links are down, use [archive.org](https://archive.org) to find cached versions.
