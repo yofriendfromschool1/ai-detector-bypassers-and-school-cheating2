@@ -501,7 +501,8 @@ C. Cheap multi-model access
 |----------|------------|
 | [OpenRouter](https://openrouter.ai/) | One key → Claude, GLM, Qwen, DeepSeek, Mistral, etc. Pay-as-you-go |
 | [Arena](https://arena.ai) | Free side-by-side; pick which model sounds most human |
-| [Yupp AI](https://yupp.ai/) | Many models + community |
+~~| [Yupp AI](https://yupp.ai/) | Many models + community |~~
+| [Together AI](https://chat.together.ai/) | DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Sign-Up / Up To 110 Daily |
 | [ISH](https://beta.ish.chat) | Mentioned in workflow; cheap experiments |
 | [Groq](https://groq.com/) | Fast Llama/Qwen-class inference |
 | [Together](https://together.ai/) / [Fireworks](https://fireworks.ai/) | Open-model APIs |
